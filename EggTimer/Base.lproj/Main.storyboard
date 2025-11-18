@@ -148,12 +148,29 @@
                                                 </constraints>
                                                 <color key="trackTintColor" red="0.75390404460000005" green="0.85103189950000002" blue="0.8853959441" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                                             </progressView>
+                                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="WmH-Lj-TVH">
+                                                <rect key="frame" x="148.5" y="178" width="77" height="40"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="height" constant="40" id="8f1-bJ-exb"/>
+                                                    <constraint firstAttribute="width" constant="77" id="Jqs-XQ-bDk"/>
+                                                </constraints>
+                                                <color key="tintColor" red="0.79607843140000001" green="0.32914930580000001" blue="0.13844794029999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                <state key="normal" title="Button"/>
+                                                <buttonConfiguration key="configuration" style="filled" title="Cancel">
+                                                    <color key="baseBackgroundColor" red="0.79607843140000001" green="0.3294117647" blue="0.13725490200000001" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                                </buttonConfiguration>
+                                                <connections>
+                                                    <action selector="cancelButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="cT8-Ae-1IL"/>
+                                                </connections>
+                                            </button>
                                         </subviews>
                                         <constraints>
+                                            <constraint firstItem="WmH-Lj-TVH" firstAttribute="centerX" secondItem="nJN-th-c5K" secondAttribute="centerX" id="KqM-fs-hZf"/>
                                             <constraint firstItem="Itd-FN-O1v" firstAttribute="leading" secondItem="nJN-th-c5K" secondAttribute="leading" constant="30" id="LT6-I1-sC5"/>
                                             <constraint firstAttribute="trailing" secondItem="x6s-L0-eJT" secondAttribute="trailing" constant="30" id="MYA-u0-dxs"/>
                                             <constraint firstItem="Itd-FN-O1v" firstAttribute="top" secondItem="x6s-L0-eJT" secondAttribute="bottom" constant="31.5" id="SYc-fy-FMZ"/>
                                             <constraint firstItem="Itd-FN-O1v" firstAttribute="centerX" secondItem="nJN-th-c5K" secondAttribute="centerX" id="ZBD-TY-rAB"/>
+                                            <constraint firstAttribute="bottom" secondItem="WmH-Lj-TVH" secondAttribute="bottom" id="fqc-2f-KVM"/>
                                             <constraint firstItem="x6s-L0-eJT" firstAttribute="leading" secondItem="nJN-th-c5K" secondAttribute="leading" constant="30" id="fwe-Vz-oT8"/>
                                             <constraint firstAttribute="trailing" secondItem="Itd-FN-O1v" secondAttribute="trailing" constant="30" id="kbx-E6-vuH"/>
                                             <constraint firstItem="Itd-FN-O1v" firstAttribute="centerY" secondItem="nJN-th-c5K" secondAttribute="centerY" id="uFh-fT-fLn"/>
@@ -172,6 +189,7 @@
                         </constraints>
                     </view>
                     <connections>
+                        <outlet property="cancelButtonOutlet" destination="WmH-Lj-TVH" id="WBe-rp-ISf"/>
                         <outlet property="progressBar" destination="x6s-L0-eJT" id="Q1k-tQ-Jbi"/>
                         <outlet property="progressContainerView" destination="Itd-FN-O1v" id="mZm-QM-zMQ"/>
                         <outlet property="progressFillView" destination="mni-Xo-vgB" id="MQa-7D-RQs"/>

@@ -22,6 +22,8 @@ class ViewController: UIViewController {
     var resetWorkItem: DispatchWorkItem?
     
     
+
+    @IBOutlet weak var cancelButtonOutlet: UIButton!
     @IBOutlet weak var progressBar: UIProgressView!
     @IBOutlet weak var progressFillWidthConstraint: NSLayoutConstraint!
     @IBOutlet weak var progressFillView: UIView!
@@ -44,9 +46,20 @@ class ViewController: UIViewController {
         progressFillView.clipsToBounds = true
     }
     
+    @IBAction func cancelButton(_ sender: UIButton) {
+        resetTimerStates()
+        textBox.text = "How do you like your eggs?"
+        UIView.animate(withDuration: 0.25) {
+            sender.alpha = 0
+        }
+    }
     @IBAction func hardnessSelected(_ sender: UIButton) {
         
         resetTimerStates()
+        UIView.animate(withDuration: 0.25) {
+            self.cancelButtonOutlet.alpha = 1
+        }
+        
         
         if let hardness = sender.currentTitle,let minutes = eggTimes[hardness], let colorHex = eggColorHex[hardness] {
             
